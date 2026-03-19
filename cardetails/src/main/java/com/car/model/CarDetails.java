@@ -9,6 +9,7 @@ public class CarDetails {
 private int id;
 private String cName;
 private String cType;
+private String DType;
 private double cPrice;
 public int getId() {
 	return id;
@@ -17,6 +18,14 @@ public int getId() {
 public void setId(int id) {
 	this.id = id;
 }
+public String getDType() {
+	return DType;
+}
+
+public void setDType(String dType) {
+	DType = dType;
+}
+
 public String getcName() {
 	return cName;
 }
